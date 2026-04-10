@@ -1,0 +1,496 @@
+[
+    {
+        "abi": "any",
+        "arch": "x86",
+        "archive_type": "zip",
+        "availability_type": "CA",
+        "build_date": "2026-01-23T18:23:37+00:00",
+        "certifications": [
+            "tck"
+        ],
+        "cpu_gen": [],
+        "distro_version": [
+            25,
+            32,
+            21,
+            0
+        ],
+        "download_url": "https://cdn.azul.com/zulu/bin/zulu25.32.21-ca-jre25.0.2-macosx_x64.zip",
+        "hw_bitness": 64,
+        "java_package_type": "jre",
+        "java_version": [
+            25,
+            0,
+            2
+        ],
+        "javafx_bundled": false,
+        "last_modified": "2026-02-03T11:27:14+00:00",
+        "latest": true,
+        "md5_hash": "dc95f7bfd470c7a1c441c6339562ab26",
+        "name": "zulu25.32.21-ca-jre25.0.2-macosx_x64.zip",
+        "openjdk_build_number": 10,
+        "os": "macos",
+        "package_uuid": "70426fe0-69d1-4d29-a4e4-1168d7487e08",
+        "product": "zulu",
+        "release_status": "ga",
+        "release_type": "PSU",
+        "sha256_hash": "f9f550468e8598748093ac88ce470ace10572f5af6f8e4e1460ead412dbc6d26",
+        "signatures": [
+            {
+                "details": {
+                    "digest_algo": "8",
+                    "key_id": "B1998361219BD9C9",
+                    "sig_algo": "1",
+                    "sig_version": "4",
+                    "timestamp": "2026-01-29T13:17:43"
+                },
+                "signature": "iQIzBAABCAAdFiEEJ7wMjLPYFiP1m9rcsZmDYSGb2ckFAml7XfcACgkQsZmDYSGb2cl1BxAAhQITQeHAgkmlr8dH5r/MqDhbT+x0qbWwFVUYIHo50ze5JfbRu5eDRuMuNvGdLPFRtRJuasmqnUuPVn2GhVnHY2ngoX6JxmeOf2wYbbYO0RKx2fd6MxYPaIfqzzbd9wrOWKRj+OBO9GDxxBUal0tS4Lkanks86aTnfN/LW+9X7kfr72zd+8hns0ybzkOOIDHJahYQlzWl190h7Q+pXgWL012tIUCKZ2Mg3uDJp+MzmBduiRJeqCMCtYxq2Pd1i/vCIUFWbrk9p+S92bcyOczD+KW8oFs9gv5SvLezFsxvtepwztoJv1Fd8MQDEPeUKI+NDPEenshP9gShHSgqcp5MSd1ZUghvvVzzKki9bgM7NF/eH5H8USKj9BUOZlQHz0EuGrgKMdUKHVaEBo5ZQKnL0GRa9vmnZW8vWzRm4mKedqKqyfrQwXRqJUaPfSUYp0g23w30Z7i8nzrP3ai3vPi0IjejO2hfx2O9Z6CBQZDRWFA/FLZ2rC72dPEaLrqjxopqM1b88PS/Us0i0S5CcCHUnSBhp4gVyjkhKSe+2EYtZ4RBKDjcnoKwDkBvaXkyDKejsTiJyhgytK4BKtTIspevjcvG314aJpVGf5OXYqfRP1+zzTre8Z8LstFZjxHEa8931yFkXDfMP0ef0TN/tLg6M0mFCRDOHILDjVYV1AQFbcA=",
+                "signature_index": 0,
+                "type": "openpgp",
+                "url": "https://api.azul.com/metadata/v1/zulu/packages/70426fe0-69d1-4d29-a4e4-1168d7487e08/signature-binary?signature-index=0"
+            }
+        ],
+        "size": 58563300,
+        "support_term": "lts"
+    },
+    {
+        "abi": "any",
+        "arch": "arm",
+        "archive_type": "zip",
+        "availability_type": "CA",
+        "build_date": "2026-01-23T18:23:37+00:00",
+        "certifications": [
+            "tck"
+        ],
+        "cpu_gen": [
+            "v8"
+        ],
+        "distro_version": [
+            25,
+            32,
+            21,
+            0
+        ],
+        "download_url": "https://cdn.azul.com/zulu/bin/zulu25.32.21-ca-jre25.0.2-macosx_aarch64.zip",
+        "hw_bitness": 64,
+        "java_package_type": "jre",
+        "java_version": [
+            25,
+            0,
+            2
+        ],
+        "javafx_bundled": false,
+        "last_modified": "2026-02-03T11:27:14+00:00",
+        "latest": true,
+        "md5_hash": "c531874b6e2ae79e244e934fee44e8b0",
+        "name": "zulu25.32.21-ca-jre25.0.2-macosx_aarch64.zip",
+        "openjdk_build_number": 10,
+        "os": "macos",
+        "package_uuid": "23eeb991-5234-438c-86de-cf3372b02b85",
+        "product": "zulu",
+        "release_status": "ga",
+        "release_type": "PSU",
+        "sha256_hash": "9d3aaa5b2bb7511c9c1193259280262d8117e7b0723bde18ab5fcc0ba4df0a58",
+        "signatures": [
+            {
+                "details": {
+                    "digest_algo": "8",
+                    "key_id": "B1998361219BD9C9",
+                    "sig_algo": "1",
+                    "sig_version": "4",
+                    "timestamp": "2026-01-29T13:15:40"
+                },
+                "signature": "iQIzBAABCAAdFiEEJ7wMjLPYFiP1m9rcsZmDYSGb2ckFAml7XXwACgkQsZmDYSGb2cmMVg//SWVdt6Wbm29ZZ0ebC3enYODjES5qlSd4zUddWA57buBOAh/j8NWnxp2A8i/jK7yHuugywYWZzKAPjKrtV9AhBKWO01BHf+FhJNBep6aztxTJu4LGsNHWMNTDkKl33HP2moAt9ksDB7/RWbj3RGq7lrNZ2+HAFI+UOQu5GYaB1OCFrIJefr+vzG+VLSqemG9jYCOV3x7cDAeDpO1ykdKCcl2+lbg3A4Ai9FGlPzJqoQKY3jz+h15kBcmOXvyw7HM0jSWKxDGj1wrqipRVC8qG+Wf+sDcnC9Bh7dTA+Kz8eSgrcauzsi17TutsL2fptWS2nz/qbrItnjFf0Sgk00C3t2HuG11LImdTvR3Eit6eIg/+Pl1jPlp3R8fE1WmsjkWiFG/R4hVAb+Jhrn6yhcQd82lhLJB9zznVsmhbzcePHE4Y9tbRbQyQmnfJDZb+Gt8F+oSnCtup3aDqQYWtjNFKpUw+U6AJtuuKIcZhoHIe/6/WyucQAtWMLKeqq7m8ktHj4U6EWfGXaFnSNTOFEEZe3JonHn/PegFaDLm22uO9aJv2V5Jp844/E3M83D4u00QS3F+/IwIhysBksxZHXAYnroNIX0O7ZI5iUHYt+2s/qpmaCfj/wNimgxLAsvc3GFqxEG/4uZjBqC6C54kwVZIUJFZ2aWP1VQ/MrIZ5id+Wx2Y=",
+                "signature_index": 0,
+                "type": "openpgp",
+                "url": "https://api.azul.com/metadata/v1/zulu/packages/23eeb991-5234-438c-86de-cf3372b02b85/signature-binary?signature-index=0"
+            }
+        ],
+        "size": 57309800,
+        "support_term": "lts"
+    },
+    {
+        "abi": "any",
+        "arch": "x86",
+        "archive_type": "zip",
+        "availability_type": "CA",
+        "build_date": "2026-01-23T18:23:37+00:00",
+        "certifications": [
+            "tck"
+        ],
+        "cpu_gen": [],
+        "distro_version": [
+            25,
+            32,
+            21,
+            0
+        ],
+        "download_url": "https://cdn.azul.com/zulu/bin/zulu25.32.21-ca-jre25.0.2-linux_x64.zip",
+        "hw_bitness": 64,
+        "java_package_type": "jre",
+        "java_version": [
+            25,
+            0,
+            2
+        ],
+        "javafx_bundled": false,
+        "last_modified": "2026-02-03T11:27:14+00:00",
+        "latest": true,
+        "lib_c_type": "glibc",
+        "md5_hash": "7d384d92a786119ed0bd520a397dd095",
+        "name": "zulu25.32.21-ca-jre25.0.2-linux_x64.zip",
+        "openjdk_build_number": 10,
+        "os": "linux",
+        "package_uuid": "331941da-2539-45ff-98e3-8fc615c07d3b",
+        "product": "zulu",
+        "release_status": "ga",
+        "release_type": "PSU",
+        "sha256_hash": "2f649adfcb391e4aea364130e83ecf2b188c50fee1d90fe49a9791b57d230024",
+        "signatures": [
+            {
+                "details": {
+                    "digest_algo": "8",
+                    "key_id": "B1998361219BD9C9",
+                    "sig_algo": "1",
+                    "sig_version": "4",
+                    "timestamp": "2026-01-29T13:10:00"
+                },
+                "signature": "iQIzBAABCAAdFiEEJ7wMjLPYFiP1m9rcsZmDYSGb2ckFAml7XCgACgkQsZmDYSGb2cncjRAAjsmtvH8Na1wHfYlshDTjJjo7AvyqZwEjhl6dJ9lo0M0YXAPEtFvrLGTFnNAmtuEJJAE9S1GT4bRScagog8EM+G0/84AGj//fiqCNUoNDoVDEGbXKhzeDdIJnZQRfYt9qZW5W5xxYF7VwmY3PLZCje63pCesZ0SmVFhlisAOmXk/QtUNB9JlXdmWUeD6+QlYXzCxXtNi0bclqWHZax63bfye1/0MOVTc27+YNV6kNPROGzGlAEaMDkB0VAA3tHmP8oiOcPsgr5mAMlxgBbkQAVRk0vafVNNuMrqi93Vyjiv2EmRRTb+Zg+BkVVJxsmCEiGsxl45ODCmOo6QJgptGJTendttYsNImdklsZmSqUTz3vqF/O8mVxSdo8PcEIsf5tDg1tztg7PF5Mau3RVuDZdo7hw5eKuYOYz443qFRyl/GLvsx+R3CjQT4z6srSm15DfWVmf7hRBqQODA0jHu9EmfUdlAZAXaZTFSpIMWLJd70VmFZ2otNC0htE+HRlZQye5jbFU4hPlm1gBJ8TD+K2o/fH9P3eh0tNUOpUL4zaycn+sA25h956irNEVWCAkxRyEW1qyGBg43bW0s2eX4Ka815iVlsAYxmdA+p0dppi3iQdmWuIQ/LWbLqMPvWy0tRhktARe1uu9fgzU/8vbDgwRBW1tIgKC4hNczevoXzj5ik=",
+                "signature_index": 0,
+                "type": "openpgp",
+                "url": "https://api.azul.com/metadata/v1/zulu/packages/331941da-2539-45ff-98e3-8fc615c07d3b/signature-binary?signature-index=0"
+            }
+        ],
+        "size": 61520300,
+        "support_term": "lts"
+    },
+    {
+        "abi": "any",
+        "arch": "x86",
+        "archive_type": "zip",
+        "availability_type": "CA",
+        "build_date": "2026-01-23T18:23:37+00:00",
+        "certifications": [
+            "tck"
+        ],
+        "cpu_gen": [],
+        "distro_version": [
+            25,
+            32,
+            21,
+            0
+        ],
+        "download_url": "https://cdn.azul.com/zulu/bin/zulu25.32.21-ca-jre25.0.2-win_x64.zip",
+        "hw_bitness": 64,
+        "java_package_type": "jre",
+        "java_version": [
+            25,
+            0,
+            2
+        ],
+        "javafx_bundled": false,
+        "last_modified": "2026-02-03T11:27:14+00:00",
+        "latest": true,
+        "md5_hash": "276a0e0239dbdf26f5184f1628ab12ac",
+        "name": "zulu25.32.21-ca-jre25.0.2-win_x64.zip",
+        "openjdk_build_number": 10,
+        "os": "windows",
+        "package_uuid": "9f7fbe1e-4ff9-4d8e-b506-6710b7a0e682",
+        "product": "zulu",
+        "release_status": "ga",
+        "release_type": "PSU",
+        "sha256_hash": "a4b7e3c3929d513cdc774583d375ce07fcb8671833258f468fd2fa0d8227ba48",
+        "signatures": [
+            {
+                "details": {
+                    "digest_algo": "8",
+                    "key_id": "B1998361219BD9C9",
+                    "sig_algo": "1",
+                    "sig_version": "4",
+                    "timestamp": "2026-01-29T13:42:11"
+                },
+                "signature": "iQIzBAABCAAdFiEEJ7wMjLPYFiP1m9rcsZmDYSGb2ckFAml7Y7MACgkQsZmDYSGb2cnorA//WgTs1lifQ8oeFBsxvNvynoQDo+drneJ0B821OMtiNQpkDtQxD4dq3vg8wIixcXUwTJm9w1+2r58l7LxYOTwLPoOj3MyWr17LI+DCZWeVwOb7W920w+i3xPPmjCMFj7DclKEtvtDjCped/fXwgizY+W8e0njEMBEvGc7/GT4KHLas5ttDgUmJY9fR7mFdeQWTZCigLZ6ltQN2jnQZBM1hIKIZg09TJhrbwCyfd/z8WtvQt1qa2DO4y/N9f5Xaw17x9cUCTPYk5pxxLtzqvRVNzCb6WqpBXf5jFubEelsmxmN9fcel5T+BJJzQgCgRvVVFuFV/eYTiApJQHP0gPxSzUMhNBy06Ema0c2TpgJr0QITHdwj9d60njNmYADAvOseyyqEtUqSHNGPEMJgkMiD/z/dDUUP89kysMIujYkHFQOrrn3hbR2wZ/UXiPWGXIF9DAa9Xf206xks3Bi0IJIsWlFFeDYwmUECNNxIo62eECwLC9CyvovRkKGjEORtQ8kPLbTiotutOTaSbYwxH9E2OmjoU/XYrRTKY9NSob9+U4BDcZS6io2uK24j/+NL1/ORCWdrX3L3FjQYDPpNHTSa6XCa8Xvi4vf/OAkXcjCnEO/Mv8ZWFW4BUsrMXE8YeThhEOMQElGFgxRJQ9aaXQ+xBtyTAlAuUtgs2U22kJff30s4=",
+                "signature_index": 0,
+                "type": "openpgp",
+                "url": "https://api.azul.com/metadata/v1/zulu/packages/9f7fbe1e-4ff9-4d8e-b506-6710b7a0e682/signature-binary?signature-index=0"
+            }
+        ],
+        "size": 58848100,
+        "support_term": "lts"
+    },
+    {
+        "abi": "any",
+        "arch": "arm",
+        "archive_type": "zip",
+        "availability_type": "CA",
+        "build_date": "2026-01-23T18:23:37+00:00",
+        "certifications": [
+            "tck"
+        ],
+        "cpu_gen": [
+            "v8"
+        ],
+        "distro_version": [
+            25,
+            32,
+            21,
+            0
+        ],
+        "download_url": "https://cdn.azul.com/zulu/bin/zulu25.32.21-ca-jre25.0.2-win_aarch64.zip",
+        "hw_bitness": 64,
+        "java_package_type": "jre",
+        "java_version": [
+            25,
+            0,
+            2
+        ],
+        "javafx_bundled": false,
+        "last_modified": "2026-02-03T11:27:14+00:00",
+        "latest": true,
+        "md5_hash": "af6914c5c13b584953050d0d608ee6e4",
+        "name": "zulu25.32.21-ca-jre25.0.2-win_aarch64.zip",
+        "openjdk_build_number": 10,
+        "os": "windows",
+        "package_uuid": "26b0ae9d-68d2-4714-8309-8e82166123dc",
+        "product": "zulu",
+        "release_status": "ga",
+        "release_type": "PSU",
+        "sha256_hash": "1106eec3bd166a117ccaf20f15bbec6537e27307be328b8a9e93a053c857fe7c",
+        "signatures": [
+            {
+                "details": {
+                    "digest_algo": "8",
+                    "key_id": "B1998361219BD9C9",
+                    "sig_algo": "1",
+                    "sig_version": "4",
+                    "timestamp": "2026-01-29T13:42:09"
+                },
+                "signature": "iQIzBAABCAAdFiEEJ7wMjLPYFiP1m9rcsZmDYSGb2ckFAml7Y7EACgkQsZmDYSGb2clcuQ//WPfHCQC9ZAHIX2sBV31PtlLEhNBwxM/YiPJp0uB9vYbXbWnIeiSQE68OCiLl9hIgkTat0AknF8+I9jDMqvI5KeSn4IBDlxBjlmQxLtgdSBAlXuR7icOMKL5iGArb1b8boPME+O0zYONSyqXC7l9Y2z1gj9xX/SvDWBlo74KPfPgnJ5aOOLYQxDo1SVe0HJQVyqLKhxIqaW39IMSjauszoJ+P5HlFI+4FB/n0GULtwAV5ywAqsG7jIqrYd+NqEOmz3H6EjdXbcocxI6xVp1JjCJnX0xnGhqsM3wnXR63AvPUnlpwnDKqrH7MiLsXZHRY3Mt6Ybz/FxVa8I5AFXbCUf/mIMXQUJ4DJ3vG++oTDouQO5WYrEffAX+7+Iv1NKo3Ly5TPLCfFIbaRvp9Bxawl5JKDAV7vDW3CzyVMpxNW4P5C/IAH9kXe0faH8MkTa7f9mWjiBbOQIEkRYG1rUM2yKizyYozGsu4Jq/PALxQwlwKdRQYLYhzIBofbrypI4VcEWwD5OKgDeDkf/TqV55n9Ln2QJolCFduktDZjjKaVm10STKV2q4KNa1XZw9YbV++Kx0Pp0V64lixpKvuiH8FtRovY6/M2M2/xClPq3yHleIxO6hpaLmVt/ev+PDcoluBx50P1wvXRUiN37tOIEqRchw+f/maBHAzUyb/q1dDgbpo=",
+                "signature_index": 0,
+                "type": "openpgp",
+                "url": "https://api.azul.com/metadata/v1/zulu/packages/26b0ae9d-68d2-4714-8309-8e82166123dc/signature-binary?signature-index=0"
+            }
+        ],
+        "size": 40308400,
+        "support_term": "lts"
+    },
+    {
+        "abi": "any",
+        "arch": "x86",
+        "archive_type": "zip",
+        "availability_type": "CA",
+        "build_date": "2025-09-05T12:58:16+00:00",
+        "certifications": [
+            "tck"
+        ],
+        "cpu_gen": [],
+        "distro_version": [
+            25,
+            28,
+            85,
+            0
+        ],
+        "download_url": "https://cdn.azul.com/zulu/bin/zulu25.28.85-ca-jre25.0.0-linux_x64.zip",
+        "hw_bitness": 64,
+        "java_package_type": "jre",
+        "java_version": [
+            25,
+            0,
+            0
+        ],
+        "javafx_bundled": false,
+        "last_modified": "2025-09-16T08:01:40+00:00",
+        "latest": true,
+        "lib_c_type": "glibc",
+        "md5_hash": "ccd86910613f2c1cb0bdcf591c8300ac",
+        "name": "zulu25.28.85-ca-jre25.0.0-linux_x64.zip",
+        "openjdk_build_number": 36,
+        "os": "linux",
+        "package_uuid": "5224b618-fbf5-4884-91e5-18e9ee0a300d",
+        "product": "zulu",
+        "release_status": "ga",
+        "release_type": "PSU",
+        "sha256_hash": "780d7b58d1d1063a6fe721d368d96660e913ab690c4bf04b6dc80ee527facc95",
+        "signatures": [
+            {
+                "details": {
+                    "digest_algo": "8",
+                    "key_id": "B1998361219BD9C9",
+                    "sig_algo": "1",
+                    "sig_version": "4",
+                    "timestamp": "2025-09-08T08:57:08"
+                },
+                "signature": "iQIzBAABCAAdFiEEJ7wMjLPYFiP1m9rcsZmDYSGb2ckFAmi+mmQACgkQsZmDYSGb2clWLhAAhD4YeuHIH1WpReugvFouSEoLsRf7pl2UEffQqtdw6hu2H3uUbDzhlIwlrmQ5b7nVWPYsAeK2i90kwQwOanHhyJMtUzieJ0TXZfQMubT5hiKP3G3oj664sdpFmKZksqKxTuUfVy0tUzA+ZJd6NM7kF7dpsZMjX4E/ugxSL64jeRU8RCAQ/Hh9U+IBUR2kzE3HSa5kFlMwQF9QLjchEuxnlFUX2/nvxeAxj9EWv2t62/+HdCOVzpz272qMsb3sf1iD/BgTpyxdxZbhnBtlYM44SvLuGO9xkD/NQ9DhrQPUXm0qe8Lm/s/w95msv8IyrelBTScF/MFTrlLCfvzxoXCbqOuQpZq0qdBWdrQ4Qul90dv1qZuJek2l+kTZJrz5fkqfgXehotQ15M6Cfgk6s87wBiT1ksYpO08oqp82hlxwiE84XsdvnAsyuNVQKE2alm/Wk/O0RKHqHPCrLRQSg1Al500zxquSYS/R5STxPv3VSah+Ad2U5/GcI6UWXr0b2OoaMPaIy0ZSWK2IpoHhd9WqCbL97mgMIQo2cvb9Mcy4rVk3V1/eL6OapJm6/IpQMNjYZtZkchmAXyTBTOXKVNPs0TUjFHWxZ7ZNklLBjFsQ4GoVepVcc9vlXfcWB86uv7CnHAlJMYwP4Ym5Z49yEYjBomh1B9YXkt/qafb16lcXsew=",
+                "signature_index": 0,
+                "type": "openpgp",
+                "url": "https://api.azul.com/metadata/v1/zulu/packages/5224b618-fbf5-4884-91e5-18e9ee0a300d/signature-binary?signature-index=0"
+            }
+        ],
+        "size": 61061000,
+        "support_term": "lts"
+    },
+    {
+        "abi": "any",
+        "arch": "x86",
+        "archive_type": "zip",
+        "availability_type": "CA",
+        "build_date": "2025-09-05T12:58:16+00:00",
+        "certifications": [
+            "tck"
+        ],
+        "cpu_gen": [],
+        "distro_version": [
+            25,
+            28,
+            85,
+            0
+        ],
+        "download_url": "https://cdn.azul.com/zulu/bin/zulu25.28.85-ca-jre25.0.0-win_x64.zip",
+        "hw_bitness": 64,
+        "java_package_type": "jre",
+        "java_version": [
+            25,
+            0,
+            0
+        ],
+        "javafx_bundled": false,
+        "last_modified": "2025-09-16T08:01:40+00:00",
+        "latest": true,
+        "md5_hash": "49cabfbb06286d199a3ceba53ac0144c",
+        "name": "zulu25.28.85-ca-jre25.0.0-win_x64.zip",
+        "openjdk_build_number": 36,
+        "os": "windows",
+        "package_uuid": "d51db4cb-ee5b-4cfa-a19a-43767463e2d5",
+        "product": "zulu",
+        "release_status": "ga",
+        "release_type": "PSU",
+        "sha256_hash": "d3c5db7864e6412ce3971c0b065def64942d7b0f3d02581f7f0472cac21fbba9",
+        "signatures": [
+            {
+                "details": {
+                    "digest_algo": "8",
+                    "key_id": "B1998361219BD9C9",
+                    "sig_algo": "1",
+                    "sig_version": "4",
+                    "timestamp": "2025-09-08T09:24:53"
+                },
+                "signature": "iQIzBAABCAAdFiEEJ7wMjLPYFiP1m9rcsZmDYSGb2ckFAmi+oOUACgkQsZmDYSGb2clrGhAAqyVTm7aBSb9SzRVb4LysEZ3x2s+DKUaZdAON//oPHVFFyMjXnBkV/L4p15kn7p+0datlbr3M7ryTekkEuFNVflItW9/5M3J3HFFOg+AZFZ0+lh8lwJ0ttt0UzV7eZcOFKCWW4pp2gQZR8VV3aCCc+TMYujL0f6nczzpfxk6ue6ZPHRdyQpd/ZoPmV9M4VeDBTK/RoGweWaz6V2B27WTwJl0cj+TxKx2VFKSL6j3dO6DVP7fOqI2aFIJqhuzGdjEnDRA8F1DrubTiWECc23ekCfxZlyXi/ZIDOzlt4Axe/Q4hZA8IVfcX2KKVyrfm1EuCKpkT2y9YTlLK2B0TjJ7nyEKf7u/nMIf1HjLqIw2wMLeuNYuJ8jxXontp6JddnKQswxMYI4d51niLQAeb5v6u60ngRAEZkqUC9DMxPQc2TKuSh7sw5i7nucG6Fg6+jak1yFoOqSTYPROyIzgK4zM8iy69qrXMantZtO+Ij6IPOcRtF13I5ccyUZxE40AvP1Z3cCUSrl+/kZ20hpVZoM8CcfsVXvzkQ3VvdA55nyox+K1qdBNzzTbII3Psxkv3S4x+/TqOJZiscyextBHlG/GcE9wvlli+5+ke93pKTuGr04fKKFhAu5F+Y9FsnkP6J0QpHLZhd1oYcuuaFblXyILkYltiXTKf4b3bGE0gyt+isvY=",
+                "signature_index": 0,
+                "type": "openpgp",
+                "url": "https://api.azul.com/metadata/v1/zulu/packages/d51db4cb-ee5b-4cfa-a19a-43767463e2d5/signature-binary?signature-index=0"
+            }
+        ],
+        "size": 58402800,
+        "support_term": "lts"
+    },
+    {
+        "abi": "any",
+        "arch": "x86",
+        "archive_type": "zip",
+        "availability_type": "CA",
+        "build_date": "2025-09-05T12:58:16+00:00",
+        "certifications": [
+            "tck"
+        ],
+        "cpu_gen": [],
+        "distro_version": [
+            25,
+            28,
+            85,
+            0
+        ],
+        "download_url": "https://cdn.azul.com/zulu/bin/zulu25.28.85-ca-jre25.0.0-macosx_x64.zip",
+        "hw_bitness": 64,
+        "java_package_type": "jre",
+        "java_version": [
+            25,
+            0,
+            0
+        ],
+        "javafx_bundled": false,
+        "last_modified": "2025-09-16T08:01:40+00:00",
+        "latest": true,
+        "md5_hash": "e664580fc121a8520bb0ac846528faf7",
+        "name": "zulu25.28.85-ca-jre25.0.0-macosx_x64.zip",
+        "openjdk_build_number": 36,
+        "os": "macos",
+        "package_uuid": "274ce31a-a644-4dbc-b43f-808faf10beac",
+        "product": "zulu",
+        "release_status": "ga",
+        "release_type": "PSU",
+        "sha256_hash": "97352ebc7b6e25c75a6f84f9f51cbdcd134792e911185681d54e7e712f35d301",
+        "signatures": [
+            {
+                "details": {
+                    "digest_algo": "8",
+                    "key_id": "B1998361219BD9C9",
+                    "sig_algo": "1",
+                    "sig_version": "4",
+                    "timestamp": "2025-09-09T10:43:34"
+                },
+                "signature": "iQIzBAABCAAdFiEEJ7wMjLPYFiP1m9rcsZmDYSGb2ckFAmjABNYACgkQsZmDYSGb2clpXw/9FnkqR0YfZk263dBQy+au0dz/OMhXlue6G4oKmAtuhkFlLCH4uF6FUqmWJtMQ3QocmzsrqIJmGilxQortCkn4CmPp069Q99yqd4dYSzPGSaXP4dhQ+A7Ft6mjeoQD/nWmwfksszI1LPmhGYR9tGWTo3hop/YLLnv4Ukq0HAfu/MZopUZs4ApOBDJqYiMDXF0DdarrXF7YsVOjOyitlQR7PHoMzSR0UXRHhjI6qNyASfs/e2+TpN4+ynac6IaS+fFAqHi56QiSLgVkw/FG+j/JJHu1boNpJgVImYLiv5ue1hbhvwavyDu9hElvwJR5O5UByS40hT5Br67I8esivBJ2WELDcKskerTfTXnZHbaWARNwGyZt+8e/JdBPh4lyLtpUfD6U+dUSXcSLcHzkWzvccZx8Z4bp+++4nNCWZCu9BFAxg11Z37o7iFNuxzvifcHfLMRnZIyyA79nFO8+qQF1ZgY8yU7soQ7xf8P4XDgBBPwSVDPoxAtnkCDs8tCF9S0JFwjuK59FfycqGzYphc89LDSyDQ6hHHweH40W/mQS9Ia0d8CIG+YALH9/xQhsOIuQrbYkUnSKkNGvMnDHNn1toEhJuOeaSL+iOzRsVrMU/AQJ58htSyLq8pu4xaPO5zCp3BuF+m+sOXbpmwzmYCG6QhlW/Vjh3Z5qiuYYP+Sxg1k=",
+                "signature_index": 0,
+                "type": "openpgp",
+                "url": "https://api.azul.com/metadata/v1/zulu/packages/274ce31a-a644-4dbc-b43f-808faf10beac/signature-binary?signature-index=0"
+            }
+        ],
+        "size": 58111000,
+        "support_term": "lts"
+    },
+    {
+        "abi": "any",
+        "arch": "arm",
+        "archive_type": "zip",
+        "availability_type": "CA",
+        "build_date": "2025-09-05T12:58:16+00:00",
+        "certifications": [
+            "tck"
+        ],
+        "cpu_gen": [
+            "v8"
+        ],
+        "distro_version": [
+            25,
+            28,
+            85,
+            0
+        ],
+        "download_url": "https://cdn.azul.com/zulu/bin/zulu25.28.85-ca-jre25.0.0-macosx_aarch64.zip",
+        "hw_bitness": 64,
+        "java_package_type": "jre",
+        "java_version": [
+            25,
+            0,
+            0
+        ],
+        "javafx_bundled": false,
+        "last_modified": "2025-09-16T08:01:40+00:00",
+        "latest": true,
+        "md5_hash": "64b6a58043ca3773f24c14a63d7ffde5",
+        "name": "zulu25.28.85-ca-jre25.0.0-macosx_aarch64.zip",
+        "openjdk_build_number": 36,
+        "os": "macos",
+        "package_uuid": "4db4543d-d8c9-4147-a36c-92e0ae4f4ac5",
+        "product": "zulu",
+        "release_status": "ga",
+        "release_type": "PSU",
+        "sha256_hash": "46409885868c8e19b1bdc3bfe8e27512e4b20af0d6b69441f6f2746c4c41bb71",
+        "signatures": [
+            {
+                "details": {
+                    "digest_algo": "8",
+                    "key_id": "B1998361219BD9C9",
+                    "sig_algo": "1",
+                    "sig_version": "4",
+                    "timestamp": "2025-09-09T10:41:34"
+                },
+                "signature": "iQIzBAABCAAdFiEEJ7wMjLPYFiP1m9rcsZmDYSGb2ckFAmjABF4ACgkQsZmDYSGb2clGMhAAvhJ4tua3N+tNzFG6HsDH2YUa7Y1YP+kAoTeP1A5riasbkBmxmfGakCtQ889z1y2X8VkQnOvm7bkI/0hsG3dmBmx3+aUx2Vm70YKfpR+ffgKq3wRBTBj1VBIyq+R90JYF+BaEHZdH+Rw7P5z7pSCaA297fLOwhlEP9rlsMFhdHalCAT021iucbKscNCnmJ2ocduLlu+yXamOCM+dglLxgglg4F3fsQhkI4IRNnhu4kxr5/5zrm7f5hrmxwRYiR3jVSx64gNf3jMiIE9r1iEI9YMftWMbKeyfhEIK8icuxXP/5PucwPz0Y16FYiipuxCNWbG/60Jb4SU8LnoUDy2JVpvIMH1kIbvUh3tTHIAsB4uREUwrBjHo7ke0ULM5KXLu2FQT6Rs1PzujIkX8xvWgVBFn/+h6ghq7yvXhStIOmMjdI6RMhkHh4tKsiZi0zfENuC64m3Up8GKnaHC2RXFVQfRcJVmKKSQO6JvPRFmelsAMd+6LLrqW+blylZiwIQtPtoixVUx5OArHCazCPnDiM4HteXzOwP+ane3OAGHhjW0trMasFlCl8VEMlIa6uyUdm8+fWuk3VTyaCjH96b3MP8LerhTomcIiGCEZpBuRxMZD0LuiHbVNt0fN9y1z83f84KyoM7XtlgNCnLMg0kWc4HTSFQJSuYfisXJKlZ1yNI2k=",
+                "signature_index": 0,
+                "type": "openpgp",
+                "url": "https://api.azul.com/metadata/v1/zulu/packages/4db4543d-d8c9-4147-a36c-92e0ae4f4ac5/signature-binary?signature-index=0"
+            }
+        ],
+        "size": 56859400,
+        "support_term": "lts"
+    }
+]
