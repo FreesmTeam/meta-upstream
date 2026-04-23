@@ -1,5 +1,15 @@
 [
     {
+        "maven": "net.fabricmc:intermediary:26.2-snapshot-4",
+        "stable": true,
+        "version": "26.2-snapshot-4"
+    },
+    {
+        "maven": "net.fabricmc:intermediary:26.2-snapshot-3",
+        "stable": true,
+        "version": "26.2-snapshot-3"
+    },
+    {
         "maven": "net.fabricmc:intermediary:26.2-snapshot-2",
         "stable": true,
         "version": "26.2-snapshot-2"
