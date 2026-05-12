@@ -1,6 +1,13 @@
 {
-    "last_updated": "20260320105948",
+    "last_updated": "20260512172020",
     "versions": [
+        {
+            "download_url": "https://repo.llaun.ch/libraries/by/ely/authlib/7.0.72-ely.1/authlib-7.0.72-ely.1.jar",
+            "file_sha1": "48aafa8556fba6fdb7723e6a1a4b862b93273500",
+            "file_size": 152078,
+            "target_version": "7.0.72",
+            "true_version": "7.0.72-ely.1"
+        },
         {
             "download_url": "https://repo.llaun.ch/libraries/by/ely/authlib/7.0.63-ely.1/authlib-7.0.63-ely.1.jar",
             "file_sha1": "db81a3d574efba0134c65c7f96bf73157286e631",
