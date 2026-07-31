@@ -156,6 +156,11 @@
         "id": "RE_kwDOFjpgDM4Vop30.9o2yqvO5/CmOTg==",
         "release_link": "https://github.com/adoptium/temurin8-binaries/releases/tag/jdk8u502-b07",
         "release_name": "jdk8u502-b07",
+        "release_notes": {
+            "link": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u502-b07/OpenJDK8U-jdk-release-notes_8.0.502_07.json",
+            "name": "OpenJDK8U-jdk-release-notes_8.0.502_07.json",
+            "size": 15445
+        },
         "release_type": "ga",
         "source": {
             "link": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u502-b07/OpenJDK8U-jdk-sources_8u502b07.tar.gz",
@@ -163,7 +168,7 @@
             "size": 94296707
         },
         "timestamp": "2026-07-31T10:00:51+00:00",
-        "updated_at": "2026-07-31T14:07:09+00:00",
+        "updated_at": "2026-07-31T15:06:26+00:00",
         "vendor": "eclipse",
         "version_data": {
             "build": 7,

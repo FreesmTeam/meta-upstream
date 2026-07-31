@@ -241,6 +241,11 @@
         "id": "RE_kwDOFjpjCs4VbJ7A.57kN3leneOZ5cg==",
         "release_link": "https://github.com/adoptium/temurin17-binaries/releases/tag/jdk-17.0.20%2B8",
         "release_name": "jdk-17.0.20+8",
+        "release_notes": {
+            "link": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20%2B8/OpenJDK17U-jdk-release-notes_17.0.20_8.json",
+            "name": "OpenJDK17U-jdk-release-notes_17.0.20_8.json",
+            "size": 70427
+        },
         "release_type": "ga",
         "source": {
             "link": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20%2B8/OpenJDK17U-jdk-sources_17.0.20_8.tar.gz",
@@ -248,7 +253,7 @@
             "size": 109235059
         },
         "timestamp": "2026-07-24T17:14:15+00:00",
-        "updated_at": "2026-07-31T14:13:22+00:00",
+        "updated_at": "2026-07-31T15:11:26+00:00",
         "vendor": "eclipse",
         "version_data": {
             "build": 8,

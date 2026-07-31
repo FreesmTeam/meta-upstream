@@ -269,6 +269,11 @@
         "id": "RE_kwDOI-qQc84VbBQt.5r6HNbfYYukrZQ==",
         "release_link": "https://github.com/adoptium/temurin21-binaries/releases/tag/jdk-21.0.12%2B8",
         "release_name": "jdk-21.0.12+8",
+        "release_notes": {
+            "link": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.12%2B8/OpenJDK21U-jdk-release-notes_21.0.12_8.json",
+            "name": "OpenJDK21U-jdk-release-notes_21.0.12_8.json",
+            "size": 90722
+        },
         "release_type": "ga",
         "source": {
             "link": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.12%2B8/OpenJDK21U-jdk-sources_21.0.12_8.tar.gz",
@@ -276,7 +281,7 @@
             "size": 115041249
         },
         "timestamp": "2026-07-24T15:51:55+00:00",
-        "updated_at": "2026-07-31T14:12:20+00:00",
+        "updated_at": "2026-07-31T15:13:15+00:00",
         "vendor": "eclipse",
         "version_data": {
             "build": 8,
