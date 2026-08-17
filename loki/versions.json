@@ -1,12 +1,21 @@
 {
     "versions": [
         {
+            "download_url": "https://github.com/unmojang/Loki/releases/download/v2.6.4/Loki-2.6.4.jar",
+            "file_sha1": "314d1ca14ad09f1da0b3041b82527166cff679d8",
+            "file_size": 335421,
+            "prerelease": false,
+            "published_at": "2026-08-17T03:47:47Z",
+            "recommended": true,
+            "version": "2.6.4"
+        },
+        {
             "download_url": "https://github.com/unmojang/Loki/releases/download/v2.6.3/Loki-2.6.3.jar",
             "file_sha1": "9ee5060d181a32608931db12c0131dd23d2bd686",
             "file_size": 332716,
             "prerelease": false,
             "published_at": "2026-07-06T18:49:28Z",
-            "recommended": true,
+            "recommended": false,
             "version": "2.6.3"
         },
         {
