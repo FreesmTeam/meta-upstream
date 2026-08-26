@@ -47,6 +47,7 @@
                     "checksum": "087a67240cd659a35dd894ee1201ec1f989e244cbe29500f4fc0f00443850d09",
                     "checksum_link": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u504-b01/OpenJDK8U-jre_x64_windows_hotspot_8u504b01.msi.sha256.txt",
                     "link": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u504-b01/OpenJDK8U-jre_x64_windows_hotspot_8u504b01.msi",
+                    "metadata_link": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u504-b01/OpenJDK8U-jre_x64_windows_hotspot_8u504b01.msi.json",
                     "name": "OpenJDK8U-jre_x64_windows_hotspot_8u504b01.msi",
                     "signature_link": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u504-b01/OpenJDK8U-jre_x64_windows_hotspot_8u504b01.msi.sig",
                     "size": 32010240
@@ -59,6 +60,7 @@
                     "link": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u504-b01/OpenJDK8U-jre_x64_windows_hotspot_8u504b01.zip",
                     "metadata_link": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u504-b01/OpenJDK8U-jre_x64_windows_hotspot_8u504b01.zip.json",
                     "name": "OpenJDK8U-jre_x64_windows_hotspot_8u504b01.zip",
+                    "signature_link": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u504-b01/OpenJDK8U-jre_x64_windows_hotspot_8u504b01.zip.sig",
                     "size": 40104826
                 },
                 "project": "jdk",
@@ -81,7 +83,7 @@
             "size": 94314011
         },
         "timestamp": "2026-08-25T08:14:42+00:00",
-        "updated_at": "2026-08-26T09:31:16+00:00",
+        "updated_at": "2026-08-26T09:31:36+00:00",
         "vendor": "eclipse",
         "version_data": {
             "build": 1,
