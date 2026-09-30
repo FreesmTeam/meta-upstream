@@ -1,19 +1,19 @@
 {
-    "last_updated": "20260917163352",
+    "last_updated": "20260929141724",
     "versions": [
         {
-            "download_url": "https://repo.llaun.ch/libraries/by/ely/authlib/10.0.77-ely.1/authlib-10.0.77-ely.1.jar",
-            "file_sha1": "42e79cb55a1b641a0a631137123e91a933ab69d9",
-            "file_size": 157376,
+            "download_url": "https://repo.llaun.ch/libraries/by/ely/authlib/10.0.77-ely.2/authlib-10.0.77-ely.2.jar",
+            "file_sha1": "4659e5e38c3786e2f8aeeba8d6480368b92797d0",
+            "file_size": 157444,
             "target_version": "10.0.77",
-            "true_version": "10.0.77-ely.1"
+            "true_version": "10.0.77-ely.2"
         },
         {
-            "download_url": "https://repo.llaun.ch/libraries/by/ely/authlib/10.0.76-ely.1/authlib-10.0.76-ely.1.jar",
-            "file_sha1": "f4594bb147a91b6394b3845b4e5867d50e478f22",
-            "file_size": 157458,
+            "download_url": "https://repo.llaun.ch/libraries/by/ely/authlib/10.0.76-ely.2/authlib-10.0.76-ely.2.jar",
+            "file_sha1": "402f51ba6d9c62cf93726ca4e33351e2a568d4a9",
+            "file_size": 157526,
             "target_version": "10.0.76",
-            "true_version": "10.0.76-ely.1"
+            "true_version": "10.0.76-ely.2"
         },
         {
             "download_url": "https://repo.llaun.ch/libraries/by/ely/authlib/9.0.75-ely.1/authlib-9.0.75-ely.1.jar",
