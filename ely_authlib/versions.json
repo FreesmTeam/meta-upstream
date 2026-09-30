@@ -1,5 +1,5 @@
 {
-    "last_updated": "20260929141724",
+    "last_updated": "20260930094247",
     "versions": [
         {
             "download_url": "https://repo.llaun.ch/libraries/by/ely/authlib/10.0.77-ely.2/authlib-10.0.77-ely.2.jar",
@@ -16,25 +16,25 @@
             "true_version": "10.0.76-ely.2"
         },
         {
-            "download_url": "https://repo.llaun.ch/libraries/by/ely/authlib/9.0.75-ely.1/authlib-9.0.75-ely.1.jar",
-            "file_sha1": "480b9d40c26a671eeca46e1611aac88e07a3803e",
-            "file_size": 150076,
+            "download_url": "https://repo.llaun.ch/libraries/by/ely/authlib/9.0.75-ely.3/authlib-9.0.75-ely.3.jar",
+            "file_sha1": "7c45abfcaf80762e8a3aee75d3e7ed1465dce4d9",
+            "file_size": 150355,
             "target_version": "9.0.75",
-            "true_version": "9.0.75-ely.1"
+            "true_version": "9.0.75-ely.3"
         },
         {
-            "download_url": "https://repo.llaun.ch/libraries/by/ely/authlib/8.0.73-ely.1/authlib-8.0.73-ely.1.jar",
-            "file_sha1": "634ec5c4ec7e0524bc6e7a5a399bc31c6c24d6e3",
-            "file_size": 149683,
+            "download_url": "https://repo.llaun.ch/libraries/by/ely/authlib/8.0.73-ely.2/authlib-8.0.73-ely.2.jar",
+            "file_sha1": "f5f108e78c0b3379df4c2b27c9b8a6e344a9096b",
+            "file_size": 149961,
             "target_version": "8.0.73",
-            "true_version": "8.0.73-ely.1"
+            "true_version": "8.0.73-ely.2"
         },
         {
-            "download_url": "https://repo.llaun.ch/libraries/by/ely/authlib/7.0.72-ely.1/authlib-7.0.72-ely.1.jar",
-            "file_sha1": "48aafa8556fba6fdb7723e6a1a4b862b93273500",
-            "file_size": 152078,
+            "download_url": "https://repo.llaun.ch/libraries/by/ely/authlib/7.0.72-ely.2/authlib-7.0.72-ely.2.jar",
+            "file_sha1": "4099c4f3ea9eab21a2a2036e2296120c81dc8858",
+            "file_size": 152356,
             "target_version": "7.0.72",
-            "true_version": "7.0.72-ely.1"
+            "true_version": "7.0.72-ely.2"
         },
         {
             "download_url": "https://repo.llaun.ch/libraries/by/ely/authlib/7.0.63-ely.1/authlib-7.0.63-ely.1.jar",
