@@ -1,0 +1,238 @@
+[
+    {
+        "published_at": "2026-06-29T07:11:09Z",
+        "version": "0.5.15-alpha"
+    },
+    {
+        "published_at": "2026-06-10T09:19:28Z",
+        "version": "0.5.14-alpha"
+    },
+    {
+        "published_at": "2026-06-10T07:43:17Z",
+        "version": "0.5.13-alpha"
+    },
+    {
+        "published_at": "2026-05-09T03:55:13Z",
+        "version": "0.5.12-alpha"
+    },
+    {
+        "published_at": "2026-05-09T03:18:14Z",
+        "version": "0.5.11-alpha"
+    },
+    {
+        "published_at": "2026-05-09T02:58:11Z",
+        "version": "0.5.10-alpha"
+    },
+    {
+        "published_at": "2026-04-30T12:38:45Z",
+        "version": "0.5.9-alpha"
+    },
+    {
+        "published_at": "2026-04-08T14:09:38Z",
+        "version": "0.5.8-alpha"
+    },
+    {
+        "published_at": "2026-03-31T02:58:37Z",
+        "version": "0.5.7-alpha"
+    },
+    {
+        "published_at": "2026-03-25T17:16:37Z",
+        "version": "0.5.6-alpha"
+    },
+    {
+        "published_at": "2026-03-25T11:26:30Z",
+        "version": "0.5.5-alpha"
+    },
+    {
+        "published_at": "2026-03-15T08:57:58Z",
+        "version": "0.5.4-alpha"
+    },
+    {
+        "published_at": "2026-03-14T11:54:13Z",
+        "version": "0.5.3-alpha"
+    },
+    {
+        "published_at": "2026-03-14T00:52:54Z",
+        "version": "0.5.2-alpha"
+    },
+    {
+        "published_at": "2026-03-13T14:56:09Z",
+        "version": "0.5.1-alpha"
+    },
+    {
+        "published_at": "2026-03-12T01:29:09Z",
+        "version": "0.5.0-alpha"
+    },
+    {
+        "published_at": "2026-02-19T05:01:31Z",
+        "version": "0.4.4-alpha"
+    },
+    {
+        "published_at": "2026-02-13T05:18:48Z",
+        "version": "0.4.3-alpha"
+    },
+    {
+        "published_at": "2026-01-30T03:09:06Z",
+        "version": "0.4.2-alpha"
+    },
+    {
+        "published_at": "2026-01-29T02:59:58Z",
+        "version": "0.4.1-alpha"
+    },
+    {
+        "published_at": "2026-01-23T01:05:15Z",
+        "version": "0.4.0-alpha"
+    },
+    {
+        "published_at": "2026-01-17T14:11:34Z",
+        "version": "0.3.35-alpha"
+    },
+    {
+        "published_at": "2026-01-10T03:08:12Z",
+        "version": "0.3.34-alpha"
+    },
+    {
+        "published_at": "2025-12-28T12:55:44Z",
+        "version": "0.3.33-alpha"
+    },
+    {
+        "published_at": "2025-12-27T19:22:53Z",
+        "version": "0.3.32-alpha"
+    },
+    {
+        "published_at": "2025-12-21T14:19:11Z",
+        "version": "0.3.31-alpha"
+    },
+    {
+        "published_at": "2025-12-08T08:08:31Z",
+        "version": "0.3.30-alpha"
+    },
+    {
+        "published_at": "2025-12-07T13:56:34Z",
+        "version": "0.3.29-alpha"
+    },
+    {
+        "published_at": "2025-12-07T08:07:13Z",
+        "version": "0.3.28-alpha"
+    },
+    {
+        "published_at": "2025-11-27T14:20:21Z",
+        "version": "0.3.27-alpha"
+    },
+    {
+        "published_at": "2025-11-20T08:05:15Z",
+        "version": "0.3.26-alpha"
+    },
+    {
+        "published_at": "2025-11-19T14:02:18Z",
+        "version": "0.3.25-alpha"
+    },
+    {
+        "published_at": "2025-11-02T04:19:35Z",
+        "version": "0.3.24-alpha"
+    },
+    {
+        "published_at": "2025-11-02T01:44:18Z",
+        "version": "0.3.23-alpha"
+    },
+    {
+        "published_at": "2025-11-02T01:19:48Z",
+        "version": "0.3.22-alpha"
+    },
+    {
+        "published_at": "2025-10-20T14:17:57Z",
+        "version": "0.3.21-alpha"
+    },
+    {
+        "published_at": "2025-10-11T02:17:50Z",
+        "version": "0.3.20-alpha"
+    },
+    {
+        "published_at": "2025-10-05T08:12:49Z",
+        "version": "0.3.19-alpha"
+    },
+    {
+        "published_at": "2025-10-04T12:05:02Z",
+        "version": "0.3.17-alpha"
+    },
+    {
+        "published_at": "2025-09-21T11:44:57Z",
+        "version": "0.3.16-alpha"
+    },
+    {
+        "published_at": "2025-09-13T11:36:59Z",
+        "version": "0.3.15-alpha"
+    },
+    {
+        "published_at": "2025-09-12T16:01:16Z",
+        "version": "0.3.14-alpha"
+    },
+    {
+        "published_at": "2025-07-27T07:49:24Z",
+        "version": "0.3.13-alpha"
+    },
+    {
+        "published_at": "2025-07-26T04:29:05Z",
+        "version": "0.3.11-alpha"
+    },
+    {
+        "published_at": "2025-07-06T13:19:26Z",
+        "version": "0.3.10-alpha"
+    },
+    {
+        "published_at": "2025-07-06T11:25:10Z",
+        "version": "0.3.9-alpha"
+    },
+    {
+        "published_at": "2025-07-06T07:32:26Z",
+        "version": "0.3.8-alpha"
+    },
+    {
+        "published_at": "2025-06-23T00:10:56Z",
+        "version": "0.3.7-alpha"
+    },
+    {
+        "published_at": "2025-06-22T10:24:23Z",
+        "version": "0.3.6-alpha"
+    },
+    {
+        "published_at": "2025-06-22T04:28:13Z",
+        "version": "0.3.5-alpha"
+    },
+    {
+        "published_at": "2025-05-15T14:42:46Z",
+        "version": "0.3.4-alpha"
+    },
+    {
+        "published_at": "2025-05-15T09:46:06Z",
+        "version": "0.3.3-alpha"
+    },
+    {
+        "published_at": "2025-04-30T03:23:13Z",
+        "version": "0.3.2-alpha"
+    },
+    {
+        "published_at": "2025-04-27T04:46:32Z",
+        "version": "0.3.1-alpha"
+    },
+    {
+        "published_at": "2025-02-27T13:14:20Z",
+        "version": "0.3.0-alpha"
+    },
+    {
+        "published_at": "2024-11-21T14:36:19Z",
+        "version": "0.2.4-alpha"
+    },
+    {
+        "published_at": "2024-08-19T04:05:06Z",
+        "version": "0.2.3-alpha"
+    },
+    {
+        "published_at": "2024-06-05T02:57:47Z",
+        "version": "0.2.2-alpha"
+    },
+    {
+        "published_at": "2024-05-09T00:30:14Z",
+        "version": "0.2.1-alpha"
+    }
+]
