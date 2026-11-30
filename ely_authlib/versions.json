@@ -1,6 +1,13 @@
 {
-    "last_updated": "20261124154017",
+    "last_updated": "20261130205629",
     "versions": [
+        {
+            "download_url": "https://dl.freesmlauncher.org/ely/libraries/by/ely/authlib/13.0.85-ely.1/authlib-13.0.85-ely.1.jar",
+            "file_sha1": "211d353b2e7d58cf08797399d81f2533c7ac423c",
+            "file_size": 191335,
+            "target_version": "13.0.85",
+            "true_version": "13.0.85-ely.1"
+        },
         {
             "download_url": "https://dl.freesmlauncher.org/ely/libraries/by/ely/authlib/12.0.82-ely.1/authlib-12.0.82-ely.1.jar",
             "file_sha1": "5686732252246c2a0017a2c5240aeb32c0859a11",
