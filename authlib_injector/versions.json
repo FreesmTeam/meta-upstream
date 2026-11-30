@@ -56,7 +56,7 @@
         },
         {
             "download_url": "https://github.com/yushijinhun/authlib-injector/releases/download/v1.2.2/authlib-injector-1.2.2.jar",
-            "file_sha1": "bb8af1826a612f3b5899332827833fe84df2190b",
+            "file_sha1": "f81950421cdb22d632261fd6cf712b01cecbe801",
             "file_size": 336625,
             "prerelease": false,
             "published_at": "2023-03-25T10:42:43Z",
@@ -83,7 +83,7 @@
         },
         {
             "download_url": "https://github.com/yushijinhun/authlib-injector/releases/download/v1.1.47/authlib-injector-1.1.47.jar",
-            "file_sha1": "2dd774418ef68d08b7223eeaa4ff6a0ae3edaada",
+            "file_sha1": "fee2bbf908e3451de41258b4a6def530a04d154f",
             "file_size": 329566,
             "prerelease": false,
             "published_at": "2022-07-14T11:37:08Z",
@@ -110,7 +110,7 @@
         },
         {
             "download_url": "https://github.com/yushijinhun/authlib-injector/releases/download/v1.1.44/authlib-injector-1.1.44.jar",
-            "file_sha1": "3e35390a7b93ad4dde2b2d2d5a0b9611ad9b1c38",
+            "file_sha1": "4074a37d3467d0c14ba42199c99640f9578c725b",
             "file_size": 323390,
             "prerelease": false,
             "published_at": "2022-05-03T13:42:48Z",
@@ -146,7 +146,7 @@
         },
         {
             "download_url": "https://github.com/yushijinhun/authlib-injector/releases/download/v1.1.40/authlib-injector-1.1.40.jar",
-            "file_sha1": "60460b47dd8d9ec43208a72b811646034f4570b2",
+            "file_sha1": "59434ef364bf382f3a36279b67fded24d96e5c92",
             "file_size": 311147,
             "prerelease": false,
             "published_at": "2021-11-18T13:49:40Z",
