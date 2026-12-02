@@ -87,77 +87,77 @@
         },
         {
             "download_url": "https://dl.freesmlauncher.org/ely/libraries/by/ely/authlib/7.0.60-ely.1/authlib-7.0.60-ely.1.jar",
-            "file_sha1": "3e8352ab60ca4704ff6fb0af736a9a431d4e6ee3",
+            "file_sha1": "601faa07bea1e0d3a246896ae252298236ad3967",
             "file_size": 120733,
             "target_version": "7.0.60",
             "true_version": "7.0.60-ely.1"
         },
         {
             "download_url": "https://dl.freesmlauncher.org/ely/libraries/by/ely/authlib/6.0.59-ely.1/authlib-6.0.59-ely.1.jar",
-            "file_sha1": "94da02aceeddc745c423d404415ef1e9c25d3548",
+            "file_sha1": "7d135aadb442dc4e050aff65f79ca989f7d7b782",
             "file_size": 120513,
             "target_version": "6.0.59",
             "true_version": "6.0.59-ely.1"
         },
         {
             "download_url": "https://dl.freesmlauncher.org/ely/libraries/by/ely/authlib/6.0.58-ely.2/authlib-6.0.58-ely.2.jar",
-            "file_sha1": "e73f226c7fa9375717b9b8f56d8208748302d7ab",
+            "file_sha1": "e37a495ff206e060da7d4a8dc7e6389b498ecdcc",
             "file_size": 120229,
             "target_version": "6.0.58",
             "true_version": "6.0.58-ely.2"
         },
         {
             "download_url": "https://dl.freesmlauncher.org/ely/libraries/by/ely/authlib/6.0.57-ely.5/authlib-6.0.57-ely.5.jar",
-            "file_sha1": "ad3a928338763c0e842c2bd0c5d4191a33d27927",
+            "file_sha1": "0ca6bb90f5060ae16d1474c213728d7c0aff2367",
             "file_size": 119852,
             "target_version": "6.0.57",
             "true_version": "6.0.57-ely.5"
         },
         {
             "download_url": "https://dl.freesmlauncher.org/ely/libraries/by/ely/authlib/6.0.55-ely.5/authlib-6.0.55-ely.5.jar",
-            "file_sha1": "ef7160542c3ee96f15612d5931f9bd864c7a2de8",
+            "file_sha1": "9268640bcab213a52ef3c5e6c73d5d3f22485822",
             "file_size": 119662,
             "target_version": "6.0.55",
             "true_version": "6.0.55-ely.5"
         },
         {
             "download_url": "https://dl.freesmlauncher.org/ely/libraries/by/ely/authlib/6.0.54-ely.5/authlib-6.0.54-ely.5.jar",
-            "file_sha1": "61580096b97deb5a4cc43eb301f9d67d2936b12f",
+            "file_sha1": "7315a98932a99ed8e83bbc5b3bb954e06cf6d938",
             "file_size": 119658,
             "target_version": "6.0.54",
             "true_version": "6.0.54-ely.5"
         },
         {
             "download_url": "https://dl.freesmlauncher.org/ely/libraries/by/ely/authlib/6.0.52-ely.5/authlib-6.0.52-ely.5.jar",
-            "file_sha1": "53b9f8dc083443b4de38509385857f02212c72d0",
+            "file_sha1": "e900066f727b1227d49c4a33be9971eade9dd374",
             "file_size": 119890,
             "target_version": "6.0.52",
             "true_version": "6.0.52-ely.5"
         },
         {
             "download_url": "https://dl.freesmlauncher.org/ely/libraries/by/ely/authlib/5.0.51-ely.5/authlib-5.0.51-ely.5.jar",
-            "file_sha1": "b426f5db0231f56034769036c1a0c833d5c02a88",
+            "file_sha1": "e24bfd66e0ae231bac3abcd2d8949cea0b2e2d97",
             "file_size": 118650,
             "target_version": "5.0.51",
             "true_version": "5.0.51-ely.5"
         },
         {
             "download_url": "https://dl.freesmlauncher.org/ely/libraries/by/ely/authlib/5.0.50-ely.5/authlib-5.0.50-ely.5.jar",
-            "file_sha1": "2f164445046606f59948ad93a5992f621da14658",
+            "file_sha1": "e5bc73ea85e40c72d0cd9aa71c5c6a56d648b3f6",
             "file_size": 118578,
             "target_version": "5.0.50",
             "true_version": "5.0.50-ely.5"
         },
         {
             "download_url": "https://dl.freesmlauncher.org/ely/libraries/by/ely/authlib/5.0.47-ely.5/authlib-5.0.47-ely.5.jar",
-            "file_sha1": "6dd706690076a0a2c7b15137345d5d3c3c27cabb",
+            "file_sha1": "bd9f4ac1e1deaa105c295cecb2862721c8bd0b8c",
             "file_size": 115379,
             "target_version": "5.0.47",
             "true_version": "5.0.47-ely.5"
         },
         {
             "download_url": "https://dl.freesmlauncher.org/ely/libraries/by/ely/authlib/5.0.46-ely.5/authlib-5.0.46-ely.5.jar",
-            "file_sha1": "5a6043811ba4276b814644225b31f3a656f7af6f",
+            "file_sha1": "397315e0d6957093af1113c228a871b95cd6c6dc",
             "file_size": 110923,
             "target_version": "5.0.46",
             "true_version": "5.0.46-ely.5"
