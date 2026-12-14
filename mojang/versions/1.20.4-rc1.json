@@ -159,10 +159,10 @@
     },
     "assetIndex": {
         "id": "12",
-        "sha1": "ef014a56dafea9be94aa7eec6e5464ae76a168bb",
+        "sha1": "2000cdfb847035c4320dd9ab73c40cc31a7021c9",
         "size": 438086,
-        "totalSize": 659634997,
-        "url": "https://piston-meta.mojang.com/v1/packages/ef014a56dafea9be94aa7eec6e5464ae76a168bb/12.json"
+        "totalSize": 659641039,
+        "url": "https://piston-meta.mojang.com/v1/packages/2000cdfb847035c4320dd9ab73c40cc31a7021c9/12.json"
     },
     "assets": "12",
     "complianceLevel": 1,
